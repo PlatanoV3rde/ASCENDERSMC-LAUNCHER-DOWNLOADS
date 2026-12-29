@@ -55,7 +55,7 @@ footer{background:var(--grass2);color:#e6f6ec;padding:28px 0;font-size:14px}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>AscendersMC</b><a href="#descargar">Descargar</a><a href="#instalar">Cómo instalar</a><a href="#servidor">Servidor</a><a href="https://discord.gg/cdat4EDM44">Discord</a></div></nav>
+<nav><div class="wrap"><b>AscendersMC</b><a href="#descargar">Descargar</a><a href="#instalar">Cómo instalar</a><a href="#servidor">Servidor</a><a href="https://discord.gg/cdat4EDM44">Discord</a><a href="https://ascendersmc.tebex.io/">Tienda</a></div></nav>
 
 <header class="hero">
  <div class="wrap">
@@ -129,7 +129,8 @@ const steps=[
 const facts=[
  {b:"Cobblemon",d:"Modpack de Minecraft 1.21.1"},
  {b:"ascendersmc.online",d:"IP del servidor"},
- {b:"Discord",d:DISCORD?'<a href="'+DISCORD+'">Únete a la comunidad</a>':"Enlace pendiente"}
+ {b:"Discord",d:DISCORD?'<a href="'+DISCORD+'">Únete a la comunidad</a>':"Enlace pendiente"},
+ {b:"Tienda",d:'<a href="https://ascendersmc.tebex.io/">Apoya al servidor</a>'}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const btn=(href,label)=>href?'<a class="btn main" href="'+esc(href)+'">'+esc(label)+'</a>':'<span class="btn main" aria-disabled="true">Próximamente</span>';
