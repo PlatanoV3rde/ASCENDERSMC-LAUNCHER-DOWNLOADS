@@ -23,7 +23,7 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--noche);color:var(--tiza);font:17px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 h1,h2,h3,h4{margin:0;line-height:1.1;font-weight:800;letter-spacing:-.02em}
 h1{font-size:clamp(40px,6vw,76px);letter-spacing:-.035em}
@@ -71,7 +71,7 @@ svg.i{width:20px;height:20px;flex:none}
  box-shadow:0 0 160px 50px rgba(245,237,148,.16),0 0 0 28px rgba(245,237,148,.035),0 0 0 70px rgba(245,237,148,.02)}
 .luna::after{content:"";position:absolute;inset:0;border-radius:50%;
  background:radial-gradient(circle at 28% 64%,rgba(150,128,40,.22) 0 7%,transparent 7.5%),radial-gradient(circle at 66% 28%,rgba(150,128,40,.16) 0 5%,transparent 5.5%),radial-gradient(circle at 72% 70%,rgba(150,128,40,.18) 0 9%,transparent 9.5%),radial-gradient(circle at 46% 46%,rgba(150,128,40,.1) 0 4%,transparent 4.5%)}
-.escena img{position:relative;width:100%;filter:drop-shadow(0 24px 40px rgba(0,0,0,.55))}
+.escena img{position:relative;width:86%;height:auto;margin:0 auto;object-fit:contain;filter:drop-shadow(0 24px 40px rgba(0,0,0,.55))}
 .hero h1{margin-top:8px}
 .hero .lead{font-size:clamp(18px,1.6vw,21px);color:var(--gris);max-width:36em;margin:20px auto 0}
 .acciones{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:36px}
@@ -260,7 +260,7 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;color:var(--gris);f
  <div class="wrap">
   <ul>
    <li><span class="ico"><svg class="i"><use href="#i-cubo"/></svg></span><div><b>CobbleWorld</b><span>Modpack instalado por el launcher</span></div></li>
-   <li><span class="ico"><svg class="i"><use href="#i-rayo"/></svg></span><div><b>Minecraft Java 1.21.1</b><span>Inicias sesión con Microsoft</span></div></li>
+   <li><span class="ico"><svg class="i"><use href="#i-rayo"/></svg></span><div><b>Minecraft Java 1.21.1</b><span>Premium y no premium</span></div></li>
    <li><span class="ico"><svg class="i"><use href="#i-win"/></svg></span><div><b>Windows y macOS</b><span>Intel y Apple Silicon</span></div></li>
    <li><span class="ico"><svg class="i"><use href="#i-git"/></svg></span><div><b id="franjaVer">Versión 0.15.1</b><span id="franjaFecha">23 de diciembre de 2026</span></div></li>
   </ul>
@@ -291,21 +291,21 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;color:var(--gris);f
     <ol class="pasos" role="tabpanel" id="p-win" aria-labelledby="tab-win">
      <li><div><h4>Descarga el instalador</h4><p>Se guarda como <code>ASCENDERSMC-LAUNCHER-Setup.exe</code>.</p><a class="btn btn-luna btn-sm" data-dl="win" href="#descargar"><svg class="i"><use href="#i-bajar"/></svg>Descargar para Windows</a></div></li>
      <li><div><h4>Ábrelo y sigue el asistente</h4><p>Si aparece el aviso azul de Windows, pulsa «Más información» y después «Ejecutar de todas formas».</p></div></li>
-     <li><div><h4>Inicia sesión con Microsoft</h4><p>Usa la cuenta con la que compraste Minecraft: Java Edition.</p></div></li>
+     <li><div><h4>Elige cómo entrar</h4><p>Con tu cuenta de Microsoft si tienes Minecraft premium, o en modo no premium si no lo tienes.</p></div></li>
      <li><div><h4>Pulsa Jugar</h4><p>La primera vez tarda más porque descarga CobbleWorld completo.</p></div></li>
     </ol>
     <ol class="pasos" role="tabpanel" id="p-mac" aria-labelledby="tab-mac" hidden>
      <li><div><h4>Descarga el .dmg de tu Mac</h4><p>Apple Silicon para chips M, Intel para los demás. Lo ves en el menú Apple, «Acerca de este Mac».</p><a class="btn btn-luna btn-sm" data-dl="arm" href="#descargar"><svg class="i"><use href="#i-bajar"/></svg>Apple Silicon</a> <a class="btn btn-vidrio btn-sm" data-dl="intel" href="#descargar">Intel</a></div></li>
      <li><div><h4>Arrastra la app a Aplicaciones</h4><p>Después puedes expulsar el disco que se abrió.</p></div></li>
      <li><div><h4>Ábrela con clic derecho y «Abrir»</h4><p>Solo la primera vez. Si macOS la bloquea, ve a Ajustes del Sistema, «Privacidad y seguridad», y pulsa «Abrir igualmente».</p></div></li>
-     <li><div><h4>Inicia sesión con Microsoft y pulsa Jugar</h4><p>La primera vez tarda más porque descarga CobbleWorld completo.</p></div></li>
+     <li><div><h4>Elige premium o no premium y pulsa Jugar</h4><p>La primera vez tarda más porque descarga CobbleWorld completo.</p></div></li>
     </ol>
    </div>
    <div class="lateral">
     <div class="panel">
      <h3>Antes de empezar</h3>
      <ul class="req">
-      <li><svg class="i"><use href="#i-check"/></svg><span>Una cuenta de Minecraft: Java Edition</span></li>
+      <li><svg class="i"><use href="#i-check"/></svg><span>Minecraft premium o no premium, los dos funcionan</span></li>
       <li><svg class="i"><use href="#i-check"/></svg><span>Windows 10 u 11 de 64 bits, o macOS</span></li>
       <li><svg class="i"><use href="#i-check"/></svg><span>Conexión a internet para la primera descarga</span></li>
      </ul>
@@ -331,7 +331,7 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;color:var(--gris);f
    <a class="btn btn-vidrio btn-sm" href="https://discord.gg/cdat4EDM44"><svg class="i"><use href="#i-chat"/></svg>Ir al Discord</a>
   </div>
   <div>
-   <details><summary>¿Necesito Minecraft original?<span class="mas"><svg class="i" style="width:16px;height:16px"><use href="#i-mas"/></svg></span></summary><div class="resp"><p>Sí. El launcher te pide iniciar sesión con la cuenta de Microsoft que tiene Minecraft: Java Edition.</p></div></details>
+   <details><summary>¿Necesito tener Minecraft comprado?<span class="mas"><svg class="i" style="width:16px;height:16px"><use href="#i-mas"/></svg></span></summary><div class="resp"><p>No. El launcher funciona con cuentas premium y no premium. Si compraste Minecraft, entra con tu cuenta de Microsoft. Si no, usa el modo no premium.</p></div></details>
    <details><summary>¿Qué modpack y versión usa el servidor?<span class="mas"><svg class="i" style="width:16px;height:16px"><use href="#i-mas"/></svg></span></summary><div class="resp"><p>CobbleWorld sobre Minecraft 1.21.1. El launcher lo descarga e instala por ti, así que no tienes que buscar mods por tu cuenta.</p></div></details>
    <details><summary>Windows dice que el archivo puede ser peligroso<span class="mas"><svg class="i" style="width:16px;height:16px"><use href="#i-mas"/></svg></span></summary><div class="resp"><p>Es el aviso de SmartScreen que sale con programas nuevos. Pulsa «Más información» y luego «Ejecutar de todas formas».</p><p>Descarga el launcher solo desde esta página o desde el GitHub oficial.</p></div></details>
    <details><summary>macOS no me deja abrir la app<span class="mas"><svg class="i" style="width:16px;height:16px"><use href="#i-mas"/></svg></span></summary><div class="resp"><p>Haz clic derecho sobre la app y elige «Abrir». Si sigue bloqueada, ve a Ajustes del Sistema, «Privacidad y seguridad», y pulsa «Abrir igualmente».</p></div></details>
