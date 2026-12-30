@@ -56,7 +56,7 @@ svg.i{width:20px;height:20px;flex:none}
 .top nav{display:flex;gap:28px}
 .top nav a{color:var(--gris);text-decoration:none;font-weight:500;font-size:16px;padding:8px 0;position:relative}
 .top nav a:hover{color:var(--tiza)}
-@media(max-width:1100px){.top nav{display:none}}
+@media(max-width:1180px){.top nav{display:none}}
 @media(max-width:420px){.marca .marca-txt{font-size:15px}.top .btn small{display:none}}
 
 /* portada */
@@ -103,6 +103,25 @@ section{padding:112px 0}
 .cab{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 40px;margin-bottom:48px}
 .cab p{color:var(--gris);margin-top:14px;max-width:36em}
 .cab .lado{display:flex;gap:10px;flex-wrap:wrap}
+
+
+/* ventajas */
+.vent{padding-bottom:40px}
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--linea);border:1px solid var(--linea);border-radius:var(--r3);overflow:hidden}
+.v{background:var(--noche);padding:30px 28px;display:flex;flex-direction:column;gap:10px}
+.v .ic{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:rgba(245,237,148,.1);color:var(--luna);border:1px solid rgba(245,237,148,.22)}
+.v h3{font-size:19px;margin-top:6px}
+.v p{color:var(--gris);font-size:15px}
+.comp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:20px}
+.col{border-radius:var(--r3);padding:28px 30px;border:1px solid var(--linea)}
+.col h3{font-size:18px;margin-bottom:16px}
+.col ol{margin:0;padding-left:22px;display:grid;gap:8px;color:var(--gris);font-size:16px}
+.col.otro{background:var(--ciruela)}
+.col.otro ol{text-decoration:line-through;text-decoration-color:rgba(255,255,255,.25)}
+.col.nuestro{background:linear-gradient(150deg,#4a2a63,#2a1b3d);border-color:rgba(245,237,148,.35)}
+.col.nuestro ol{color:var(--tiza)}
+@media(max-width:960px){.vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.comp{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.vgrid{grid-template-columns:minmax(0,1fr)}}
 
 /* descargas */
 .plats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
@@ -274,6 +293,7 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;color:var(--gris);f
  <div class="wrap">
   <a class="marca" href="#inicio"><img src="assets/logo-sm.png" alt="" width="46" height="38"><span class="marca-txt">ASCENDERSMC</span></a>
   <nav aria-label="Principal">
+   <a href="#ventajas">Ventajas</a>
    <a href="#descargar">Descargar</a>
    <a href="#modos">Modos</a>
    <a href="#requisitos">Requisitos</a>
@@ -325,6 +345,34 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;color:var(--gris);f
   </ul>
  </div>
 </div>
+
+
+<section class="vent" id="ventajas" aria-labelledby="tVent">
+ <div class="wrap">
+  <div class="cab"><div><h2 id="tVent">Sin complicaciones</h2><p>Con otros launchers tienes que preparar todo a mano. Este lo hace por ti y te deja en el servidor.</p></div></div>
+  <div class="vgrid">
+   <div class="v"><span class="ic"><svg class="i"><use href="#i-cubo"/></svg></span><h3>Modpack listo</h3><p>Descarga CobbleWorld con NeoForge y el resource pack del servidor. No buscas ni instalas mods uno por uno.</p></div>
+   <div class="v"><span class="ic"><svg class="i"><use href="#i-bajar"/></svg></span><h3>Siempre al día</h3><p>Cuando el servidor actualiza el modpack, el launcher descarga los cambios. El launcher también se actualiza solo.</p></div>
+   <div class="v"><span class="ic"><svg class="i"><use href="#i-check"/></svg></span><h3>Java incluido</h3><p>Trae su propio Java 21 y lo verifica. No tienes que instalarlo ni elegir versiones.</p></div>
+   <div class="v"><span class="ic"><svg class="i"><use href="#i-chat"/></svg></span><h3>Premium y no premium</h3><p>Entra con tu cuenta de Microsoft o con un nombre de jugador. Tu sesión queda guardada para la próxima vez.</p></div>
+   <div class="v"><span class="ic"><svg class="i"><use href="#i-rayo"/></svg></span><h3>Rendimiento a tu medida</h3><p>Pro o Lite Mode y cinco perfiles de rendimiento, que cambias con un clic sin reinstalar nada.</p></div>
+   <div class="v"><span class="ic"><svg class="i"><use href="#i-git"/></svg></span><h3>Servidor a la vista</h3><p>Ves si el servidor está en línea y cuántos jugadores hay antes de entrar. Si algo falla, puedes reparar la instalación.</p></div>
+  </div>
+  <div class="comp">
+   <div class="col otro"><h3>Con otro launcher</h3><ol>
+    <li>Instalar Java y NeoForge de la versión correcta</li>
+    <li>Buscar y descargar cada mod del modpack</li>
+    <li>Repetirlo cada vez que el servidor se actualiza</li>
+    <li>Agregar la IP y el resource pack a mano</li>
+   </ol></div>
+   <div class="col nuestro"><h3>Con el launcher de ASCENDERSMC</h3><ol>
+    <li>Descargar e instalar el launcher</li>
+    <li>Elegir premium o no premium</li>
+    <li>Pulsar Jugar</li>
+   </ol></div>
+  </div>
+ </div>
+</section>
 
 <section id="descargar" aria-labelledby="tDesc">
  <div class="wrap">
