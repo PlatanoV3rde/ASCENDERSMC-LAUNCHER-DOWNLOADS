@@ -3,229 +3,368 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AscendersMC Launcher</title>
-<meta name="claude:search" content="Página de descarga del launcher de un servidor de Minecraft con el modpack Cobblemon. El visitante descarga el instalador para su sistema, sigue los pasos de instalación y copia la IP del servidor. Diseño nocturno en violeta oscuro con una luna amarilla detrás del logo del servidor. Landing page de descarga de un launcher de modpack.">
-<meta name="description" content="Descarga el launcher de AscendersMC para Windows y macOS y entra al servidor de Cobblemon 1.21.1.">
-<meta property="og:title" content="AscendersMC Launcher">
-<meta property="og:description" content="Descarga el launcher y entra al servidor de Cobblemon 1.21.1.">
+<title>ASCENDERSMC Launcher</title>
+<meta name="claude:search" content="Página de descarga del launcher de un servidor de Minecraft con el modpack CobbleWorld. El visitante descarga el instalador para Windows o macOS, sigue los pasos de instalación, copia la IP y entra al Discord o la tienda. Diseño nocturno en violeta con una gran luna amarilla detrás del logo y colinas de bloques. Landing page de descarga de un launcher de modpack.">
+<meta name="description" content="Descarga el launcher de ASCENDERSMC para Windows y macOS: instala el modpack CobbleWorld y te conecta al servidor.">
+<meta property="og:title" content="ASCENDERSMC Launcher">
+<meta property="og:description" content="Instala el modpack CobbleWorld y entra a ASCENDERSMC con un clic.">
 <meta property="og:image" content="assets/logo.png">
-<meta name="theme-color" content="#17121f">
+<meta name="theme-color" content="#120d1a">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;
---noche:#17121f;--ciruela:#211a2e;--borde:#382c4c;--violeta:#914c90;--orquidea:#c784c4;
---luna:#f5ed94;--lunaHondo:#d9c95a;--tiza:#f2eef6;--gris:#b3a8c4}
+--noche:#120d1a;--cielo:#251838;--ciruela:#1b1426;--ciruela2:#231a31;--linea:rgba(255,255,255,.09);--linea2:rgba(255,255,255,.16);
+--purpura:#914c90;--magenta:#c56cc1;--luna:#f5ed94;--lunaOsc:#d8c75a;--tinta:#241a0c;
+--tiza:#f4f0f8;--gris:#b0a5c2;--gris2:#857a98;
+--r1:10px;--r2:16px;--r3:24px}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--noche);color:var(--tiza);font:17px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
-a{color:var(--orquidea);text-underline-offset:3px}
-h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.02em;line-height:1.08}
-h1{font-size:clamp(38px,5.4vw,64px)}
-h2{font-size:clamp(28px,3.4vw,40px)}
-h3{font-size:20px;font-weight:600;letter-spacing:0}
+a{color:inherit}
+h1,h2,h3,h4{margin:0;line-height:1.1;font-weight:800;letter-spacing:-.02em}
+h1{font-size:clamp(40px,6vw,76px);letter-spacing:-.035em}
+h2{font-size:clamp(30px,3.6vw,46px)}
+h3{font-size:21px;font-weight:700;letter-spacing:-.01em}
 p{margin:0}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-:focus-visible{outline:3px solid var(--luna);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.marca-txt{font-family:Silkscreen,Outfit,sans-serif;font-weight:700;letter-spacing:.02em}
+:focus-visible{outline:3px solid var(--luna);outline-offset:3px;border-radius:8px}
+svg.i{width:20px;height:20px;flex:none}
 
-/* barra superior */
-.top{position:sticky;top:0;z-index:10;background:rgba(23,18,31,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--borde)}
-.top .wrap{display:flex;align-items:center;gap:28px;min-height:68px}
-.marca{display:flex;align-items:center;gap:10px;color:var(--tiza);text-decoration:none;font-weight:600;margin-right:auto}
-.marca img{width:44px;height:auto}
-.top nav{display:flex;gap:24px;flex-wrap:wrap}
-.top nav a{color:var(--gris);text-decoration:none;font-weight:500;padding:8px 0}
+/* botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:var(--r2);font:600 17px Outfit,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;white-space:nowrap;transition:background .15s ease,border-color .15s ease,transform .15s ease,box-shadow .15s ease}
+.btn:active{transform:translateY(1px)}
+.btn-luna{background:var(--luna);color:var(--tinta);box-shadow:0 14px 44px -14px rgba(245,237,148,.7),inset 0 -3px 0 rgba(0,0,0,.12)}
+.btn-luna:hover{background:#fff7b8;box-shadow:0 18px 50px -12px rgba(245,237,148,.85),inset 0 -3px 0 rgba(0,0,0,.12)}
+.btn-purpura{background:var(--purpura);color:#fff;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
+.btn-purpura:hover{background:#a457a3}
+.btn-vidrio{background:rgba(255,255,255,.06);color:var(--tiza);border-color:var(--linea2);backdrop-filter:blur(8px)}
+.btn-vidrio:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28)}
+.btn-sm{min-height:42px;padding:0 16px;font-size:15px;border-radius:var(--r1)}
+.btn-xl{min-height:62px;padding:0 30px;font-size:19px}
+.btn small{font-weight:500;opacity:.7;font-size:.82em}
+
+/* barra */
+.top{position:sticky;top:0;z-index:20;background:rgba(18,13,26,.72);backdrop-filter:blur(14px) saturate(1.2);border-bottom:1px solid var(--linea)}
+.top .wrap{display:flex;align-items:center;gap:32px;min-height:72px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;font-size:19px}
+.marca img{width:46px;height:auto}
+.top nav{display:flex;gap:28px}
+.top nav a{color:var(--gris);text-decoration:none;font-weight:500;font-size:16px;padding:8px 0;position:relative}
 .top nav a:hover{color:var(--tiza)}
-@media(max-width:640px){.top nav a.opt{display:none}.top .wrap{gap:16px}}
+@media(max-width:980px){.top nav{display:none}}
+@media(max-width:420px){.marca .marca-txt{font-size:15px}.top .btn small{display:none}}
 
 /* portada */
-.hero{position:relative;padding:72px 0 96px;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
-.lead{font-size:20px;color:var(--gris);max-width:30em;margin-top:20px}
-.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:36px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border-radius:14px;font:600 18px Outfit,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s ease,background .15s ease}
-.btn-luna{background:var(--luna);color:#231a10;box-shadow:0 10px 40px -12px rgba(245,237,148,.55)}
-.btn-luna:hover{background:#fff6b0;transform:translateY(-1px)}
-.btn svg{width:20px;height:20px;flex:none}
-.meta{font-size:14px;color:var(--gris)}
-.otros{color:var(--tiza);font-weight:500}
-.ip{display:inline-flex;align-items:center;gap:4px;margin-top:40px;background:var(--ciruela);border:1px solid var(--borde);border-radius:14px;padding:6px 6px 6px 18px}
-.ip span{color:var(--gris);font-size:15px;margin-right:8px}
-.ip strong{font-size:19px;font-weight:600;letter-spacing:.01em}
-.ip button{margin-left:12px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--borde);background:transparent;color:var(--tiza);font:500 15px Outfit,sans-serif;cursor:pointer}
-.ip button:hover{background:var(--borde)}
-.escena{position:relative;aspect-ratio:1/0.82;display:grid;place-items:center}
-.luna{position:absolute;width:78%;aspect-ratio:1;border-radius:50%;
- background:radial-gradient(circle at 38% 36%,#fffbd0 0,var(--luna) 42%,var(--lunaHondo) 100%);
- box-shadow:0 0 120px 30px rgba(245,237,148,.18),0 0 0 22px rgba(245,237,148,.04),0 0 0 54px rgba(245,237,148,.025)}
+.hero{position:relative;overflow:hidden;text-align:center;
+ background:radial-gradient(120% 80% at 50% 100%,#3a2352 0%,var(--cielo) 38%,var(--noche) 78%)}
+.cielo{position:absolute;inset:0;pointer-events:none}
+.cielo i{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.55}
+.hero .wrap{position:relative;padding-top:56px;padding-bottom:220px}
+.escena{position:relative;width:min(560px,92vw);margin:0 auto;aspect-ratio:1/.82;display:grid;place-items:center}
+.luna{position:absolute;width:74%;aspect-ratio:1;border-radius:50%;top:4%;
+ background:radial-gradient(circle at 36% 34%,#fffce0 0,var(--luna) 40%,var(--lunaOsc) 100%);
+ box-shadow:0 0 160px 50px rgba(245,237,148,.16),0 0 0 28px rgba(245,237,148,.035),0 0 0 70px rgba(245,237,148,.02)}
 .luna::after{content:"";position:absolute;inset:0;border-radius:50%;
- background:radial-gradient(circle at 30% 62%,rgba(160,140,60,.25) 0 7%,transparent 7.5%),radial-gradient(circle at 64% 30%,rgba(160,140,60,.18) 0 5%,transparent 5.5%),radial-gradient(circle at 70% 70%,rgba(160,140,60,.2) 0 9%,transparent 9.5%)}
-.escena img{position:relative;width:96%;filter:drop-shadow(0 18px 30px rgba(0,0,0,.45))}
-.estrellas{position:absolute;inset:0;pointer-events:none;
- background-image:radial-gradient(1.5px 1.5px at 12% 22%,#fff8 50%,transparent 51%),radial-gradient(1px 1px at 28% 64%,#fff6 50%,transparent 51%),radial-gradient(1.5px 1.5px at 46% 12%,#fff7 50%,transparent 51%),radial-gradient(1px 1px at 58% 82%,#fff5 50%,transparent 51%),radial-gradient(2px 2px at 82% 18%,#fff9 50%,transparent 51%),radial-gradient(1px 1px at 92% 56%,#fff6 50%,transparent 51%),radial-gradient(1.5px 1.5px at 6% 86%,#fff5 50%,transparent 51%),radial-gradient(1px 1px at 72% 40%,#fff4 50%,transparent 51%)}
+ background:radial-gradient(circle at 28% 64%,rgba(150,128,40,.22) 0 7%,transparent 7.5%),radial-gradient(circle at 66% 28%,rgba(150,128,40,.16) 0 5%,transparent 5.5%),radial-gradient(circle at 72% 70%,rgba(150,128,40,.18) 0 9%,transparent 9.5%),radial-gradient(circle at 46% 46%,rgba(150,128,40,.1) 0 4%,transparent 4.5%)}
+.escena img{position:relative;width:100%;filter:drop-shadow(0 24px 40px rgba(0,0,0,.55))}
+.hero h1{margin-top:8px}
+.hero .lead{font-size:clamp(18px,1.6vw,21px);color:var(--gris);max-width:36em;margin:20px auto 0}
+.acciones{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:36px}
+.datos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 24px;margin-top:28px;color:var(--gris);font-size:15px}
+.ip{display:inline-flex;align-items:center;gap:12px;padding:6px 6px 6px 16px;border-radius:var(--r2);background:rgba(18,13,26,.6);border:1px solid var(--linea2)}
+.ip b{color:var(--tiza);font-weight:600;font-size:17px}
+.colinas{position:absolute;left:0;right:0;bottom:-1px;height:200px;pointer-events:none}
+.colinas svg{width:100%;height:100%;display:block}
 @media(prefers-reduced-motion:no-preference){
- .luna{animation:sube 1.4s cubic-bezier(.2,.7,.2,1) both}
- .escena img{animation:aparece 1s .35s ease-out both}
- @keyframes sube{from{transform:translateY(60px) scale(.92);opacity:0}to{transform:none;opacity:1}}
- @keyframes aparece{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}}
-@media(max-width:860px){.hero{padding:40px 0 72px}.hero .wrap{grid-template-columns:minmax(0,1fr);gap:24px}.escena{order:-1;max-width:420px;margin:0 auto;width:100%}}
+ .luna{animation:sube 1.6s cubic-bezier(.2,.7,.2,1) both}
+ .escena img{animation:llega .9s .45s ease-out both}
+ @keyframes sube{from{transform:translateY(80px);opacity:0}to{transform:none;opacity:1}}
+ @keyframes llega{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}}
+.hero h1 .marca-txt{display:inline-block;font-size:.82em}
+@media(max-width:640px){.hero h1 .marca-txt{font-size:.6em}.escena{width:min(320px,80vw)}.hero .wrap{padding-top:28px;padding-bottom:150px}.colinas{height:130px}.acciones .btn{width:100%}}
+
+/* franja de datos */
+.franja{background:#1a1224;border-bottom:1px solid var(--linea)}
+.franja ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.franja li{padding:28px 24px;display:flex;gap:14px;align-items:center;border-right:1px solid var(--linea)}
+.franja li:last-child{border-right:0}
+.franja .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(197,108,193,.12);color:var(--magenta);flex:none}
+.franja b{display:block;font-weight:600}
+.franja span{color:var(--gris);font-size:14px}
+@media(max-width:900px){.franja ul{grid-template-columns:repeat(2,minmax(0,1fr))}.franja li:nth-child(2){border-right:0}.franja li:nth-child(-n+2){border-bottom:1px solid var(--linea)}}
+@media(max-width:480px){.franja ul{grid-template-columns:minmax(0,1fr)}.franja li{border-right:0;border-bottom:1px solid var(--linea)}}
+
+section{padding:112px 0}
+.cab{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 40px;margin-bottom:48px}
+.cab p{color:var(--gris);margin-top:14px;max-width:36em}
+.cab .lado{display:flex;gap:10px;flex-wrap:wrap}
 
 /* descargas */
-section{padding:96px 0}
-.desc{background:var(--ciruela);border-block:1px solid var(--borde)}
-.cab{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 32px;margin-bottom:40px}
-.cab p{color:var(--gris);max-width:34em}
-.plat{border-top:1px solid var(--borde)}
-.fila{display:grid;grid-template-columns:56px minmax(0,1.3fr) minmax(0,1fr) auto;gap:20px;align-items:center;padding:24px 0;border-bottom:1px solid var(--borde)}
-.fila .ico{width:48px;height:48px;border-radius:12px;background:var(--noche);display:grid;place-items:center;color:var(--orquidea)}
-.fila .ico svg{width:24px;height:24px}
-.fila p{color:var(--gris);font-size:15px;margin-top:2px}
-.fila .peso{font-size:15px;color:var(--gris)}
-.fila .peso a{color:var(--gris)}
-.fila .peso a:hover{color:var(--tiza)}
-.fila.yo{position:relative}
-.fila.yo::before{content:"";position:absolute;left:-24px;top:16px;bottom:16px;width:3px;border-radius:3px;background:var(--luna)}
-.etq{display:inline-block;margin-left:10px;padding:2px 10px;border-radius:999px;background:rgba(245,237,148,.12);color:var(--luna);font-size:13px;font-weight:500;vertical-align:middle}
-.btn-linea{background:transparent;color:var(--tiza);border:1px solid var(--borde);min-height:48px;padding:0 22px;font-size:16px}
-.btn-linea:hover{background:var(--borde)}
-.fila.yo .btn-linea{background:var(--luna);color:#231a10;border-color:var(--luna)}
-.versiones{margin-top:28px;font-size:15px;color:var(--gris)}
-@media(max-width:760px){.fila{grid-template-columns:48px minmax(0,1fr);gap:8px 16px}.fila .peso{grid-column:2}.fila .btn{grid-column:1/-1;margin-top:8px}.fila.yo::before{left:-12px}}
+.plats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.plat{position:relative;display:flex;flex-direction:column;gap:18px;padding:30px 28px 28px;border-radius:var(--r3);background:linear-gradient(180deg,var(--ciruela2),var(--ciruela));border:1px solid var(--linea)}
+.plat.yo{border-color:rgba(245,237,148,.55);box-shadow:0 0 0 1px rgba(245,237,148,.25),0 30px 80px -40px rgba(245,237,148,.45)}
+.plat .sello{position:absolute;top:-13px;left:28px;padding:4px 12px;border-radius:999px;background:var(--luna);color:var(--tinta);font-size:13px;font-weight:600}
+.plat .cabp{display:flex;align-items:center;gap:14px}
+.plat .ico{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--noche);border:1px solid var(--linea);color:var(--tiza)}
+.plat .ico svg{width:26px;height:26px}
+.plat p{color:var(--gris);font-size:15px}
+.ficha{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;font-size:14px;padding:16px 0;border-block:1px solid var(--linea);margin:0}
+.ficha dt{color:var(--gris2)}
+.ficha dd{margin:0;color:var(--tiza);overflow-wrap:anywhere}
+.plat .bts{display:grid;gap:10px;margin-top:auto}
+.plat .btn{width:100%}
+@media(max-width:960px){.plats{grid-template-columns:minmax(0,1fr)}}
 
-/* instalación */
-.inst .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:start}
-.inst .intro p{color:var(--gris);margin-top:16px}
-.tabs{display:inline-flex;gap:4px;padding:4px;border-radius:12px;background:var(--ciruela);border:1px solid var(--borde);margin-bottom:28px}
-.tabs button{min-height:44px;padding:0 20px;border:0;border-radius:9px;background:transparent;color:var(--gris);font:500 16px Outfit,sans-serif;cursor:pointer}
-.tabs button[aria-selected=true]{background:var(--noche);color:var(--tiza)}
+/* instalar */
+.inst{background:linear-gradient(180deg,#160f20,var(--noche))}
+.inst .grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:40px;align-items:start}
+.panel{border-radius:var(--r3);background:var(--ciruela);border:1px solid var(--linea);padding:32px}
+.tabs{display:inline-flex;gap:4px;padding:5px;border-radius:14px;background:var(--noche);border:1px solid var(--linea);margin-bottom:32px}
+.tabs button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border:0;border-radius:10px;background:transparent;color:var(--gris);font:500 16px Outfit,sans-serif;cursor:pointer}
+.tabs button svg{width:18px;height:18px}
+.tabs button[aria-selected=true]{background:var(--ciruela2);color:var(--tiza);box-shadow:inset 0 0 0 1px var(--linea2)}
 .pasos{list-style:none;margin:0;padding:0;counter-reset:p}
-.pasos li{counter-increment:p;display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:0 0 28px;position:relative}
-.pasos li::before{content:counter(p);width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--ciruela);border:1px solid var(--borde);color:var(--luna);font-weight:600}
-.pasos li:not(:last-child)::after{content:"";position:absolute;left:17.5px;top:42px;bottom:6px;width:1px;background:var(--borde)}
-.pasos b{display:block;font-weight:600}
-.pasos span{color:var(--gris);font-size:16px}
-.req{margin-top:8px;padding:18px 20px;border-radius:14px;background:var(--ciruela);border:1px solid var(--borde);font-size:15px;color:var(--gris)}
-.req b{color:var(--tiza);font-weight:600}
-@media(max-width:860px){.inst .wrap{grid-template-columns:minmax(0,1fr);gap:24px}}
+.pasos li{counter-increment:p;position:relative;display:grid;grid-template-columns:48px minmax(0,1fr);gap:18px;padding-bottom:30px}
+.pasos li:last-child{padding-bottom:0}
+.pasos li::before{content:counter(p);width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(245,237,148,.1);color:var(--luna);font-weight:700;border:1px solid rgba(245,237,148,.25)}
+.pasos li:not(:last-child)::after{content:"";position:absolute;left:19.5px;top:48px;bottom:8px;width:1px;background:var(--linea2)}
+.pasos h4{font-size:18px;font-weight:600;letter-spacing:0;margin-top:7px}
+.pasos p{color:var(--gris);font-size:16px;margin-top:4px}
+.pasos code{font:500 14px ui-monospace,Menlo,Consolas,monospace;background:var(--noche);border:1px solid var(--linea);padding:2px 7px;border-radius:6px;color:var(--tiza);overflow-wrap:anywhere}
+.pasos .btn{margin-top:14px}
+.lateral{display:grid;gap:20px}
+.lateral .panel h3{margin-bottom:14px}
+.lateral .panel p{color:var(--gris);font-size:16px;margin-bottom:20px}
+.lateral .bts{display:flex;flex-wrap:wrap;gap:10px}
+.req{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.req li{display:flex;gap:12px;align-items:flex-start;font-size:16px}
+.req svg{color:var(--luna);margin-top:3px}
+@media(max-width:960px){.inst .grid{grid-template-columns:minmax(0,1fr)}.panel{padding:26px 22px}}
+
+/* preguntas */
+.faq .grid{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:56px}
+.faq .cab{display:block;margin:0}
+.faq .cab .btn{margin-top:28px}
+details{border-bottom:1px solid var(--linea)}
+details:first-of-type{border-top:1px solid var(--linea)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 4px;font-size:19px;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary .mas{width:32px;height:32px;border-radius:50%;border:1px solid var(--linea2);display:grid;place-items:center;flex:none;transition:transform .2s ease,background .2s ease}
+details[open] summary .mas{transform:rotate(45deg);background:var(--purpura);border-color:var(--purpura)}
+details .resp{padding:0 4px 26px;color:var(--gris);max-width:44em}
+details .resp p+p{margin-top:10px}
+@media(max-width:900px){.faq .grid{grid-template-columns:minmax(0,1fr);gap:24px}}
 
 /* comunidad */
-.com{padding:0 0 96px}
-.banda{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-radius:24px;overflow:hidden;border:1px solid var(--borde)}
-.banda a{display:flex;flex-direction:column;gap:10px;padding:44px 40px;text-decoration:none;color:var(--tiza);min-height:220px;transition:background .2s ease}
-.banda .dc{background:#3b2a58}
-.banda .dc:hover{background:#45326a}
-.banda .tb{background:var(--violeta)}
-.banda .tb:hover{background:#a058a0}
-.banda h3{font-size:clamp(24px,2.6vw,30px);font-weight:800;letter-spacing:-.01em}
-.banda p{color:rgba(242,238,246,.82);max-width:26em}
-.banda .ir{margin-top:auto;font-weight:600;color:var(--luna)}
-@media(max-width:760px){.banda{grid-template-columns:minmax(0,1fr)}.banda a{padding:32px 26px;min-height:0}}
+.com{padding-top:0}
+.banda{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.tarj{position:relative;overflow:hidden;border-radius:var(--r3);padding:44px 40px;display:flex;flex-direction:column;gap:14px;min-height:280px}
+.tarj h3{font-size:clamp(28px,3vw,38px);font-weight:800;letter-spacing:-.02em}
+.tarj p{color:rgba(244,240,248,.82);max-width:28em;font-size:18px}
+.tarj .btn{margin-top:auto;align-self:flex-start}
+.tarj .fondo{position:absolute;right:-40px;bottom:-40px;width:240px;height:240px;opacity:.13;color:#fff}
+.dc{background:linear-gradient(140deg,#3d2a5e,#2a1d44)}
+.tb{background:linear-gradient(140deg,#a357a0,#6f356e)}
+@media(max-width:800px){.banda{grid-template-columns:minmax(0,1fr)}.tarj{padding:34px 26px;min-height:0}}
 
-footer{border-top:1px solid var(--borde);padding:40px 0 48px;color:var(--gris);font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
-footer img{width:64px}
-.aviso{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--luna);color:#231a10;font-weight:600;padding:12px 20px;border-radius:12px;opacity:0;pointer-events:none;transition:.2s ease}
+/* cierre */
+.final{text-align:center;padding:100px 0;background:radial-gradient(70% 120% at 50% 0%,#2b1b40 0%,var(--noche) 70%);border-top:1px solid var(--linea)}
+.final img{width:120px;margin:0 auto 24px}
+.final p{color:var(--gris);margin-top:14px}
+.final .acciones{margin-top:32px}
+
+footer{border-top:1px solid var(--linea);padding:56px 0 40px;color:var(--gris);font-size:15px}
+.pie{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px}
+.pie .m{display:flex;gap:14px;align-items:center;color:var(--tiza);font-size:18px}
+.pie .m img{width:56px}
+.pie .m+p{margin-top:16px;max-width:24em}
+.pie h4{font-size:15px;font-weight:600;color:var(--tiza);letter-spacing:0;margin-bottom:14px}
+.pie ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.pie a{text-decoration:none}
+.pie a:hover{color:var(--tiza)}
+.pie button{all:unset;cursor:pointer}
+.pie button:hover{color:var(--tiza)}
+.pie button:focus-visible{outline:3px solid var(--luna);outline-offset:3px;border-radius:4px}
+.legal{margin-top:44px;padding-top:24px;border-top:1px solid var(--linea);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:14px;color:var(--gris2)}
+@media(max-width:860px){.pie{grid-template-columns:repeat(2,minmax(0,1fr))}.pie>div:first-child{grid-column:1/-1}}
+
+.aviso{position:fixed;left:50%;bottom:24px;z-index:30;transform:translate(-50%,24px);display:flex;align-items:center;gap:10px;background:var(--luna);color:var(--tinta);font-weight:600;padding:12px 20px;border-radius:14px;box-shadow:0 20px 50px -10px rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:.2s ease}
 .aviso.ver{opacity:1;transform:translate(-50%,0)}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-bajar" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></symbol>
+ <symbol id="i-win" viewBox="0 0 24 24"><path fill="currentColor" d="M3 5.5 10.5 4.4v7H3zM11.5 4.3 21 3v8.4h-9.5zM3 12.5h7.5v7.1L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></symbol>
+ <symbol id="i-mac" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></g></symbol>
+ <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12zM8.5 11h.01M12 11h.01M15.5 11h.01"/></symbol>
+ <symbol id="i-bolsa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8zM9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+ <symbol id="i-copiar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></g></symbol>
+ <symbol id="i-zip" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M11 6h1M11 9h1M11 12h1M10.5 15h2v3h-2z"/></symbol>
+ <symbol id="i-cubo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></g></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12 5 5 9-10"/></symbol>
+ <symbol id="i-rayo" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+ <symbol id="i-git" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="9" r="2.5"/><path d="M6 8.5v7M18 11.5c0 3-4 3-9.5 5"/></g></symbol>
+ <symbol id="i-mas" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+</svg>
 
 <header class="top">
  <div class="wrap">
-  <a class="marca" href="#"><img src="assets/logo-sm.png" alt="" width="44" height="36">AscendersMC</a>
+  <a class="marca" href="#inicio"><img src="assets/logo-sm.png" alt="" width="46" height="38"><span class="marca-txt">ASCENDERSMC</span></a>
   <nav aria-label="Principal">
    <a href="#descargar">Descargar</a>
-   <a href="#instalar" class="opt">Instalar</a>
+   <a href="#instalar">Instalar</a>
+   <a href="#preguntas">Preguntas</a>
    <a href="https://discord.gg/cdat4EDM44">Discord</a>
    <a href="https://ascendersmc.tebex.io/">Tienda</a>
   </nav>
+  <a class="btn btn-luna btn-sm" href="#descargar"><svg class="i"><use href="#i-bajar"/></svg>Descargar <small>gratis</small></a>
  </div>
 </header>
 
-<main>
-<section class="hero" aria-labelledby="titulo">
- <div class="estrellas"></div>
+<main id="inicio">
+<section class="hero" aria-labelledby="titulo" style="padding:0">
+ <div class="cielo" id="cielo" aria-hidden="true"></div>
  <div class="wrap">
-  <div>
-   <h1 id="titulo">Entra a AscendersMC sin instalar mods a mano</h1>
-   <p class="lead">El launcher instala el modpack de Cobblemon para Minecraft 1.21.1 y te deja en el servidor con un clic.</p>
-   <div class="cta">
-    <a class="btn btn-luna" id="principal" href="#descargar">
-     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
-     <span id="principalTxt">Descargar el launcher</span>
-    </a>
-    <div>
-     <div class="meta" id="principalMeta">Windows y macOS</div>
-     <a class="otros" href="#descargar">Otras plataformas</a>
-    </div>
-   </div>
-   <div class="ip">
-    <span>IP del servidor</span><strong id="ip">ascendersmc.online</strong>
-    <button type="button" id="copiar">Copiar</button>
-   </div>
-  </div>
   <div class="escena">
    <div class="luna" aria-hidden="true"></div>
-   <img src="assets/logo.png" width="720" height="591" alt="Logo de AscendersMC Network">
+   <img src="assets/logo.png" width="720" height="591" alt="Logo de ASCENDERSMC Network">
   </div>
+  <h1 id="titulo">Juega CobbleWorld en <span class="marca-txt" style="letter-spacing:0">ASCENDERSMC</span></h1>
+  <p class="lead">El launcher instala el modpack CobbleWorld para Minecraft 1.21.1 y te deja dentro del servidor con un clic.</p>
+  <div class="acciones">
+   <a class="btn btn-luna btn-xl" id="principal" href="#descargar"><svg class="i"><use href="#i-bajar"/></svg><span id="principalTxt">Descargar el launcher</span></a>
+   <a class="btn btn-vidrio btn-xl" href="https://discord.gg/cdat4EDM44"><svg class="i"><use href="#i-chat"/></svg>Unirme al Discord</a>
+   <a class="btn btn-vidrio btn-xl" href="https://ascendersmc.tebex.io/"><svg class="i"><use href="#i-bolsa"/></svg>Tienda</a>
+  </div>
+  <div class="datos">
+   <div class="ip"><span>IP</span><b>ascendersmc.online</b><button class="btn btn-vidrio btn-sm" type="button" data-copiar><svg class="i"><use href="#i-copiar"/></svg>Copiar</button></div>
+   <span id="principalMeta">Windows y macOS</span>
+  </div>
+ </div>
+ <div class="colinas" aria-hidden="true">
+  <svg viewBox="0 0 1440 200" preserveAspectRatio="none">
+   <path fill="#2a1b3d" d="M0 96h80v-24h120v40h96V64h144v32h104V48h128v40h112V72h136v-32h120v56h96V60h104v28h100v112H0z"/>
+   <path fill="#1f1530" d="M0 136h120v-20h112v28h140v-36h96v24h152v-32h120v40h104v-20h128v28h116v-36h132v24h120v96H0z"/>
+   <path fill="#1a1224" d="M0 168h180v-12h160v20h200v-16h140v12h180v-20h160v16h200v-8h220v40H0z"/>
+  </svg>
  </div>
 </section>
 
-<section class="desc" id="descargar" aria-labelledby="tDesc">
+<div class="franja">
+ <div class="wrap">
+  <ul>
+   <li><span class="ico"><svg class="i"><use href="#i-cubo"/></svg></span><div><b>CobbleWorld</b><span>Modpack instalado por el launcher</span></div></li>
+   <li><span class="ico"><svg class="i"><use href="#i-rayo"/></svg></span><div><b>Minecraft Java 1.21.1</b><span>Inicias sesión con Microsoft</span></div></li>
+   <li><span class="ico"><svg class="i"><use href="#i-win"/></svg></span><div><b>Windows y macOS</b><span>Intel y Apple Silicon</span></div></li>
+   <li><span class="ico"><svg class="i"><use href="#i-git"/></svg></span><div><b id="franjaVer">Versión 0.15.1</b><span id="franjaFecha">23 de diciembre de 2026</span></div></li>
+  </ul>
+ </div>
+</div>
+
+<section id="descargar" aria-labelledby="tDesc">
  <div class="wrap">
   <div class="cab">
-   <h2 id="tDesc">Descargar</h2>
-   <p id="verTxt">Versión 0.15.1, publicada el 23 de diciembre de 2026.</p>
+   <div><h2 id="tDesc">Descargar el launcher</h2><p id="verTxt">Versión 0.15.1, publicada el 23 de diciembre de 2026. Elige tu sistema.</p></div>
+   <div class="lado">
+    <a class="btn btn-vidrio btn-sm" href="https://github.com/PlatanoV3rde/ASCENDERSMC-LAUNCHER-DOWNLOADS/releases"><svg class="i"><use href="#i-git"/></svg>Versiones anteriores</a>
+   </div>
   </div>
-  <div class="plat" id="plat"></div>
-  <p class="versiones">¿Buscas una versión anterior? Están todas en <a href="https://github.com/PlatanoV3rde/ASCENDERSMC-LAUNCHER-DOWNLOADS/releases">GitHub</a>.</p>
+  <div class="plats" id="plats"></div>
  </div>
 </section>
 
 <section class="inst" id="instalar" aria-labelledby="tInst">
  <div class="wrap">
-  <div class="intro">
-   <h2 id="tInst">Instalar</h2>
-   <p>Lo haces una sola vez. Después solo abres el launcher y pulsas Jugar.</p>
-   <div class="req" style="margin-top:28px"><b>Necesitas</b> una cuenta de Minecraft: Java Edition. Inicias sesión con tu cuenta de Microsoft dentro del launcher.</div>
+  <div class="cab"><div><h2 id="tInst">Instalar en cuatro pasos</h2><p>Lo haces una sola vez. Después abres el launcher y pulsas Jugar.</p></div></div>
+  <div class="grid">
+   <div class="panel">
+    <div class="tabs" role="tablist" aria-label="Sistema">
+     <button role="tab" id="tab-win" aria-controls="p-win" aria-selected="true"><svg><use href="#i-win"/></svg>Windows</button>
+     <button role="tab" id="tab-mac" aria-controls="p-mac" aria-selected="false" tabindex="-1"><svg><use href="#i-mac"/></svg>macOS</button>
+    </div>
+    <ol class="pasos" role="tabpanel" id="p-win" aria-labelledby="tab-win">
+     <li><div><h4>Descarga el instalador</h4><p>Se guarda como <code>ASCENDERSMC-LAUNCHER-Setup.exe</code>.</p><a class="btn btn-luna btn-sm" data-dl="win" href="#descargar"><svg class="i"><use href="#i-bajar"/></svg>Descargar para Windows</a></div></li>
+     <li><div><h4>Ábrelo y sigue el asistente</h4><p>Si aparece el aviso azul de Windows, pulsa «Más información» y después «Ejecutar de todas formas».</p></div></li>
+     <li><div><h4>Inicia sesión con Microsoft</h4><p>Usa la cuenta con la que compraste Minecraft: Java Edition.</p></div></li>
+     <li><div><h4>Pulsa Jugar</h4><p>La primera vez tarda más porque descarga CobbleWorld completo.</p></div></li>
+    </ol>
+    <ol class="pasos" role="tabpanel" id="p-mac" aria-labelledby="tab-mac" hidden>
+     <li><div><h4>Descarga el .dmg de tu Mac</h4><p>Apple Silicon para chips M, Intel para los demás. Lo ves en el menú Apple, «Acerca de este Mac».</p><a class="btn btn-luna btn-sm" data-dl="arm" href="#descargar"><svg class="i"><use href="#i-bajar"/></svg>Apple Silicon</a> <a class="btn btn-vidrio btn-sm" data-dl="intel" href="#descargar">Intel</a></div></li>
+     <li><div><h4>Arrastra la app a Aplicaciones</h4><p>Después puedes expulsar el disco que se abrió.</p></div></li>
+     <li><div><h4>Ábrela con clic derecho y «Abrir»</h4><p>Solo la primera vez. Si macOS la bloquea, ve a Ajustes del Sistema, «Privacidad y seguridad», y pulsa «Abrir igualmente».</p></div></li>
+     <li><div><h4>Inicia sesión con Microsoft y pulsa Jugar</h4><p>La primera vez tarda más porque descarga CobbleWorld completo.</p></div></li>
+    </ol>
+   </div>
+   <div class="lateral">
+    <div class="panel">
+     <h3>Antes de empezar</h3>
+     <ul class="req">
+      <li><svg class="i"><use href="#i-check"/></svg><span>Una cuenta de Minecraft: Java Edition</span></li>
+      <li><svg class="i"><use href="#i-check"/></svg><span>Windows 10 u 11 de 64 bits, o macOS</span></li>
+      <li><svg class="i"><use href="#i-check"/></svg><span>Conexión a internet para la primera descarga</span></li>
+     </ul>
+    </div>
+    <div class="panel">
+     <h3>¿Algo no funciona?</h3>
+     <p>Escribe en el Discord con una captura del error y te ayudamos.</p>
+     <div class="bts">
+      <a class="btn btn-purpura btn-sm" href="https://discord.gg/cdat4EDM44"><svg class="i"><use href="#i-chat"/></svg>Pedir ayuda</a>
+      <button class="btn btn-vidrio btn-sm" type="button" data-copiar><svg class="i"><use href="#i-copiar"/></svg>Copiar IP</button>
+     </div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="faq" id="preguntas" aria-labelledby="tFaq">
+ <div class="wrap grid">
+  <div class="cab">
+   <h2 id="tFaq">Preguntas frecuentes</h2>
+   <p>Si tu duda no está aquí, pregúntala en el Discord.</p>
+   <a class="btn btn-vidrio btn-sm" href="https://discord.gg/cdat4EDM44"><svg class="i"><use href="#i-chat"/></svg>Ir al Discord</a>
   </div>
   <div>
-   <div class="tabs" role="tablist" aria-label="Sistema">
-    <button role="tab" id="tab-win" aria-controls="p-win" aria-selected="true">Windows</button>
-    <button role="tab" id="tab-mac" aria-controls="p-mac" aria-selected="false" tabindex="-1">macOS</button>
-   </div>
-   <ol class="pasos" role="tabpanel" id="p-win" aria-labelledby="tab-win">
-    <li><div><b>Abre el instalador</b><span>ASCENDERSMC-LAUNCHER-Setup.exe, desde tu carpeta de descargas.</span></div></li>
-    <li><div><b>Si aparece el aviso azul de Windows</b><span>Pulsa «Más información» y después «Ejecutar de todas formas».</span></div></li>
-    <li><div><b>Termina el asistente</b><span>Sigue los pasos hasta abrir AscendersMC Launcher.</span></div></li>
-    <li><div><b>Inicia sesión y pulsa Jugar</b><span>La primera vez tarda más porque descarga el modpack completo.</span></div></li>
-   </ol>
-   <ol class="pasos" role="tabpanel" id="p-mac" aria-labelledby="tab-mac" hidden>
-    <li><div><b>Abre el archivo .dmg</b><span>Elige el de Apple Silicon o el de Intel según tu Mac (menú Apple › Acerca de este Mac).</span></div></li>
-    <li><div><b>Arrastra la app a Aplicaciones</b><span>Luego expulsa el disco que se montó.</span></div></li>
-    <li><div><b>Ábrela con clic derecho › Abrir</b><span>Solo la primera vez, para que macOS te deje ejecutarla.</span></div></li>
-    <li><div><b>Inicia sesión y pulsa Jugar</b><span>La primera vez tarda más porque descarga el modpack completo.</span></div></li>
-   </ol>
+   <details><summary>¿Necesito Minecraft original?<span class="mas"><svg class="i" style="width:16px;height:16px"><use href="#i-mas"/></svg></span></summary><div class="resp"><p>Sí. El launcher te pide iniciar sesión con la cuenta de Microsoft que tiene Minecraft: Java Edition.</p></div></details>
+   <details><summary>¿Qué modpack y versión usa el servidor?<span class="mas"><svg class="i" style="width:16px;height:16px"><use href="#i-mas"/></svg></span></summary><div class="resp"><p>CobbleWorld sobre Minecraft 1.21.1. El launcher lo descarga e instala por ti, así que no tienes que buscar mods por tu cuenta.</p></div></details>
+   <details><summary>Windows dice que el archivo puede ser peligroso<span class="mas"><svg class="i" style="width:16px;height:16px"><use href="#i-mas"/></svg></span></summary><div class="resp"><p>Es el aviso de SmartScreen que sale con programas nuevos. Pulsa «Más información» y luego «Ejecutar de todas formas».</p><p>Descarga el launcher solo desde esta página o desde el GitHub oficial.</p></div></details>
+   <details><summary>macOS no me deja abrir la app<span class="mas"><svg class="i" style="width:16px;height:16px"><use href="#i-mas"/></svg></span></summary><div class="resp"><p>Haz clic derecho sobre la app y elige «Abrir». Si sigue bloqueada, ve a Ajustes del Sistema, «Privacidad y seguridad», y pulsa «Abrir igualmente».</p></div></details>
+   <details><summary>¿Qué Mac tengo, Apple Silicon o Intel?<span class="mas"><svg class="i" style="width:16px;height:16px"><use href="#i-mas"/></svg></span></summary><div class="resp"><p>Abre el menú Apple y elige «Acerca de este Mac». Si dice «Chip Apple M1» o superior, es Apple Silicon. Si dice «Procesador Intel», descarga la versión Intel.</p></div></details>
   </div>
  </div>
 </section>
 
 <section class="com" aria-label="Comunidad">
+ <div class="wrap banda">
+  <div class="tarj dc">
+   <svg class="fondo"><use href="#i-chat"/></svg>
+   <h3>Discord</h3>
+   <p>Anuncios del servidor, eventos, ayuda con el launcher y gente con quien jugar.</p>
+   <a class="btn btn-luna" href="https://discord.gg/cdat4EDM44"><svg class="i"><use href="#i-chat"/></svg>Unirme al Discord</a>
+  </div>
+  <div class="tarj tb">
+   <svg class="fondo"><use href="#i-bolsa"/></svg>
+   <h3>Tienda</h3>
+   <p>Lo que compras en la tienda ayuda a mantener ASCENDERSMC en línea.</p>
+   <a class="btn btn-luna" href="https://ascendersmc.tebex.io/"><svg class="i"><use href="#i-bolsa"/></svg>Ir a la tienda</a>
+  </div>
+ </div>
+</section>
+
+<section class="final" aria-labelledby="tFin">
  <div class="wrap">
-  <div class="banda">
-   <a class="dc" href="https://discord.gg/cdat4EDM44">
-    <h3>Discord</h3>
-    <p>Anuncios del servidor, ayuda si el launcher te da problemas y gente con quien jugar.</p>
-    <span class="ir">Unirme al Discord</span>
-   </a>
-   <a class="tb" href="https://ascendersmc.tebex.io/">
-    <h3>Tienda</h3>
-    <p>Lo que compras ahí ayuda a mantener el servidor en línea.</p>
-    <span class="ir">Ir a la tienda</span>
-   </a>
+  <img src="assets/logo-sm.png" alt="" width="120" height="99">
+  <h2 id="tFin">Nos vemos en el servidor</h2>
+  <p>Descarga el launcher, inicia sesión y entra a ascendersmc.online.</p>
+  <div class="acciones">
+   <a class="btn btn-luna btn-xl" data-dl="auto" href="#descargar"><svg class="i"><use href="#i-bajar"/></svg><span data-auto-txt>Descargar el launcher</span></a>
+   <button class="btn btn-vidrio btn-xl" type="button" data-copiar><svg class="i"><use href="#i-copiar"/></svg>Copiar IP</button>
   </div>
  </div>
 </section>
@@ -233,8 +372,25 @@ footer img{width:64px}
 
 <footer>
  <div class="wrap">
-  <img src="assets/logo-sm.png" alt="AscendersMC Network" width="64" height="53">
-  <span>AscendersMC no está afiliado a Mojang ni a Microsoft.</span>
+  <div class="pie">
+   <div><div class="m"><img src="assets/logo-sm.png" alt="" width="56" height="46"><span class="marca-txt">ASCENDERSMC</span></div><p>Servidor de Minecraft con el modpack CobbleWorld.</p></div>
+   <div><h4>Launcher</h4><ul>
+    <li><a data-dl="win" href="#descargar">Windows</a></li>
+    <li><a data-dl="arm" href="#descargar">macOS Apple Silicon</a></li>
+    <li><a data-dl="intel" href="#descargar">macOS Intel</a></li>
+    <li><a href="https://github.com/PlatanoV3rde/ASCENDERSMC-LAUNCHER-DOWNLOADS/releases">Todas las versiones</a></li>
+   </ul></div>
+   <div><h4>Comunidad</h4><ul>
+    <li><a href="https://discord.gg/cdat4EDM44">Discord</a></li>
+    <li><a href="https://ascendersmc.tebex.io/">Tienda</a></li>
+   </ul></div>
+   <div><h4>Servidor</h4><ul>
+    <li>ascendersmc.online</li>
+    <li><button type="button" data-copiar>Copiar IP</button></li>
+    <li><a href="#instalar">Cómo instalar</a></li>
+   </ul></div>
+  </div>
+  <div class="legal"><span>© 2026 ASCENDERSMC Network</span><span>No afiliado a Mojang ni a Microsoft.</span></div>
  </div>
 </footer>
 <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
@@ -243,64 +399,77 @@ footer img{width:64px}
 {
 const REPO="PlatanoV3rde/ASCENDERSMC-LAUNCHER-DOWNLOADS";
 const REL="https://github.com/"+REPO+"/releases";
-const ICO={
- win:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7H3zM11.5 4.3 21 3v8.4h-9.5zM3 12.5h7.5v7.1L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>',
- mac:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>'
-};
 const P=[
- {k:"win",ico:"win",t:"Windows",d:"Windows 10 u 11 de 64 bits",inst:/Setup\.exe$/i,zip:/windows-x64\.zip$/i,
-  url:REL+"/download/v0.15.1/ASCENDERSMC-LAUNCHER-Setup.exe",mb:45.8,zipUrl:REL+"/download/v0.15.1/ASCENDERSMC-LAUNCHER-0.15.1-windows-x64.zip",btn:"Descargar instalador"},
- {k:"arm",ico:"mac",t:"macOS con Apple Silicon",d:"Mac con chip M1, M2, M3 o M4",inst:/macos-arm64\.dmg$/i,zip:/macos-arm64\.zip$/i,
-  url:REL+"/download/v0.15.1/ASCENDERSMC-LAUNCHER-0.15.1-macos-arm64.dmg",mb:68.9,zipUrl:REL+"/download/v0.15.1/ASCENDERSMC-LAUNCHER-0.15.1-macos-arm64.zip",btn:"Descargar .dmg"},
- {k:"intel",ico:"mac",t:"macOS con Intel",d:"Mac con procesador Intel",inst:/macos-x64\.dmg$/i,zip:/macos-x64\.zip$/i,
-  url:REL+"/download/v0.15.1/ASCENDERSMC-LAUNCHER-0.15.1-macos-x64.dmg",mb:70.3,zipUrl:REL+"/download/v0.15.1/ASCENDERSMC-LAUNCHER-0.15.1-macos-x64.zip",btn:"Descargar .dmg"}
+ {k:"win",ico:"i-win",t:"Windows",d:"Windows 10 u 11 de 64 bits.",inst:/Setup\.exe$/i,zip:/windows-x64\.zip$/i,
+  url:REL+"/download/v0.15.1/ASCENDERSMC-LAUNCHER-Setup.exe",file:"ASCENDERSMC-LAUNCHER-Setup.exe",mb:45.8,
+  zipUrl:REL+"/download/v0.15.1/ASCENDERSMC-LAUNCHER-0.15.1-windows-x64.zip",tipo:"Instalador .exe",btn:"Descargar para Windows",corto:"Descargar para Windows"},
+ {k:"arm",ico:"i-mac",t:"macOS Apple Silicon",d:"Mac con chip M1, M2, M3 o M4.",inst:/macos-arm64\.dmg$/i,zip:/macos-arm64\.zip$/i,
+  url:REL+"/download/v0.15.1/ASCENDERSMC-LAUNCHER-0.15.1-macos-arm64.dmg",file:"ASCENDERSMC-LAUNCHER-0.15.1-macos-arm64.dmg",mb:68.9,
+  zipUrl:REL+"/download/v0.15.1/ASCENDERSMC-LAUNCHER-0.15.1-macos-arm64.zip",tipo:"Imagen de disco .dmg",btn:"Descargar para Apple Silicon",corto:"Descargar para Mac"},
+ {k:"intel",ico:"i-mac",t:"macOS Intel",d:"Mac con procesador Intel.",inst:/macos-x64\.dmg$/i,zip:/macos-x64\.zip$/i,
+  url:REL+"/download/v0.15.1/ASCENDERSMC-LAUNCHER-0.15.1-macos-x64.dmg",file:"ASCENDERSMC-LAUNCHER-0.15.1-macos-x64.dmg",mb:70.3,
+  zipUrl:REL+"/download/v0.15.1/ASCENDERSMC-LAUNCHER-0.15.1-macos-x64.zip",tipo:"Imagen de disco .dmg",btn:"Descargar para Intel",corto:"Descargar para Mac Intel"}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const mbTxt=n=>n.toLocaleString("es",{maximumFractionDigits:1})+" MB";
+const mb=n=>n.toLocaleString("es",{maximumFractionDigits:1})+" MB";
 const ua=navigator.userAgent||"";
-const so=/Windows/i.test(ua)?"win":/Macintosh|Mac OS X/i.test(ua)?"mac":"";
-const yo=so==="win"?"win":so==="mac"?"arm":"";
+let yo=/Windows/i.test(ua)?"win":/Macintosh|Mac OS X/i.test(ua)?"arm":"";
+if(yo==="arm"){try{const g=document.createElement("canvas").getContext("webgl");const x=g&&g.getExtension("WEBGL_debug_renderer_info");const r=x?String(g.getParameter(x.UNMASKED_RENDERER_WEBGL)):"";if(/Intel/i.test(r))yo="intel";}catch(e){}}
+const por=k=>P.find(p=>p.k===k);
 
 const pintar=()=>{
- document.getElementById("plat").innerHTML=P.map(p=>
-  '<div class="fila'+(p.k===yo?' yo':'')+'"><div class="ico">'+ICO[p.ico]+'</div>'+
-  '<div><h3>'+esc(p.t)+(p.k===yo?'<span class="etq">Tu sistema</span>':'')+'</h3><p>'+esc(p.d)+'</p></div>'+
-  '<div class="peso">'+mbTxt(p.mb)+(p.zipUrl?', o en <a href="'+esc(p.zipUrl)+'">ZIP</a>':'')+'</div>'+
-  '<a class="btn btn-linea" href="'+esc(p.url)+'">'+esc(p.btn)+'</a></div>').join("");
- const a=document.getElementById("principal");
- if(so==="win"){a.href=P[0].url;document.getElementById("principalTxt").textContent="Descargar para Windows";document.getElementById("principalMeta").textContent=mbTxt(P[0].mb)+", instalador .exe";}
- else if(so==="mac"){a.href="#descargar";document.getElementById("principalTxt").textContent="Descargar para macOS";document.getElementById("principalMeta").textContent="Apple Silicon o Intel";}
+ document.getElementById("plats").innerHTML=P.map(p=>
+  '<article class="plat'+(p.k===yo?' yo':'')+'">'+(p.k===yo?'<span class="sello">Recomendado para tu equipo</span>':'')+
+  '<div class="cabp"><span class="ico"><svg><use href="#'+p.ico+'"/></svg></span><div><h3>'+esc(p.t)+'</h3><p>'+esc(p.d)+'</p></div></div>'+
+  '<dl class="ficha"><dt>Archivo</dt><dd>'+esc(p.tipo)+'</dd><dt>Tamaño</dt><dd>'+mb(p.mb)+'</dd><dt>Nombre</dt><dd>'+esc(p.file)+'</dd></dl>'+
+  '<div class="bts"><a class="btn '+(p.k===yo?'btn-luna':'btn-purpura')+'" href="'+esc(p.url)+'"><svg class="i"><use href="#i-bajar"/></svg>'+esc(p.btn)+'</a>'+
+  '<a class="btn btn-vidrio btn-sm" href="'+esc(p.zipUrl)+'"><svg class="i"><use href="#i-zip"/></svg>Versión portable en ZIP</a></div></article>').join("");
+ document.querySelectorAll("[data-dl]").forEach(a=>{const k=a.dataset.dl==="auto"?yo:a.dataset.dl;const p=por(k);if(p)a.href=p.url;});
+ const p=por(yo);
+ if(p){
+  document.getElementById("principal").href=p.url;
+  document.getElementById("principalTxt").textContent=p.corto;
+  document.querySelectorAll("[data-auto-txt]").forEach(s=>s.textContent=p.corto);
+  document.getElementById("principalMeta").textContent=mb(p.mb)+", "+p.tipo.toLowerCase()+". Otros sistemas más abajo.";
+ }
 };
 pintar();
 
 fetch("https://api.github.com/repos/"+REPO+"/releases/latest").then(r=>r.ok?r.json():null).then(j=>{
  if(!j||!Array.isArray(j.assets))return;
- const ok=u=>typeof u==="string"&&u.startsWith("https://github.com/"+REPO+"/releases/download/");
+ const ok=u=>typeof u==="string"&&u.startsWith(REL+"/download/");
  for(const p of P){
   const a=j.assets.find(x=>p.inst.test(x.name)),z=j.assets.find(x=>p.zip.test(x.name));
-  if(a&&ok(a.browser_download_url)){p.url=a.browser_download_url;p.mb=Math.round(a.size/1e5)/10;}
+  if(a&&ok(a.browser_download_url)){p.url=a.browser_download_url;p.file=String(a.name);p.mb=Math.round(a.size/1e5)/10;}
   if(z&&ok(z.browser_download_url))p.zipUrl=z.browser_download_url;
  }
  if(typeof j.tag_name==="string"&&j.published_at){
-  const f=new Date(j.published_at).toLocaleDateString("es",{day:"numeric",month:"long",year:"numeric"});
-  document.getElementById("verTxt").textContent="Versión "+j.tag_name.replace(/^v/,"")+", publicada el "+f+".";
+  const v=j.tag_name.replace(/^v/,""),f=new Date(j.published_at).toLocaleDateString("es",{day:"numeric",month:"long",year:"numeric"});
+  document.getElementById("verTxt").textContent="Versión "+v+", publicada el "+f+". Elige tu sistema.";
+  document.getElementById("franjaVer").textContent="Versión "+v;
+  document.getElementById("franjaFecha").textContent=f;
  }
  pintar();
 }).catch(()=>{});
 
+/* estrellas */
+const cielo=document.getElementById("cielo");let h="";
+for(let i=0;i<70;i++){const s=Math.random()<.15?3:2;h+='<i style="left:'+(Math.random()*100).toFixed(2)+'%;top:'+(Math.random()*70).toFixed(2)+'%;width:'+s+'px;height:'+s+'px;opacity:'+(.2+Math.random()*.6).toFixed(2)+'"></i>';}
+cielo.innerHTML=h;
+
 /* pestañas */
 const tabs=[...document.querySelectorAll('[role=tab]')];
-const elegir=t=>{tabs.forEach(b=>{const s=b===t;b.setAttribute("aria-selected",s);b.tabIndex=s?0:-1;document.getElementById(b.getAttribute("aria-controls")).hidden=!s;});};
+const elegir=t=>tabs.forEach(b=>{const s=b===t;b.setAttribute("aria-selected",String(s));b.tabIndex=s?0:-1;document.getElementById(b.getAttribute("aria-controls")).hidden=!s;});
 tabs.forEach((t,i)=>{t.addEventListener("click",()=>elegir(t));t.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){const n=tabs[(i+(e.key==="ArrowRight"?1:tabs.length-1))%tabs.length];elegir(n);n.focus();}});});
-if(so==="mac")elegir(tabs[1]);
+if(yo==="arm"||yo==="intel")elegir(tabs[1]);
 
 /* copiar IP */
 const aviso=document.getElementById("aviso");let tm;
-const avisar=m=>{aviso.textContent=m;aviso.classList.add("ver");clearTimeout(tm);tm=setTimeout(()=>aviso.classList.remove("ver"),2200);};
-document.getElementById("copiar").addEventListener("click",async()=>{
- try{await navigator.clipboard.writeText("ascendersmc.online");avisar("IP copiada");}
+const avisar=m=>{aviso.textContent=m;aviso.classList.add("ver");clearTimeout(tm);tm=setTimeout(()=>aviso.classList.remove("ver"),2400);};
+document.querySelectorAll("[data-copiar]").forEach(b=>b.addEventListener("click",async()=>{
+ try{await navigator.clipboard.writeText("ascendersmc.online");avisar("IP copiada: ascendersmc.online");}
  catch(e){avisar("Copia la IP a mano: ascendersmc.online");}
-});
+}));
 }
 </script>
 </body>
