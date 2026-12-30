@@ -56,7 +56,7 @@ svg.i{width:20px;height:20px;flex:none}
 .top nav{display:flex;gap:28px}
 .top nav a{color:var(--gris);text-decoration:none;font-weight:500;font-size:16px;padding:8px 0;position:relative}
 .top nav a:hover{color:var(--tiza)}
-@media(max-width:980px){.top nav{display:none}}
+@media(max-width:1100px){.top nav{display:none}}
 @media(max-width:420px){.marca .marca-txt{font-size:15px}.top .btn small{display:none}}
 
 /* portada */
@@ -119,6 +119,63 @@ section{padding:112px 0}
 .plat .bts{display:grid;gap:10px;margin-top:auto}
 .plat .btn{width:100%}
 @media(max-width:960px){.plats{grid-template-columns:minmax(0,1fr)}}
+
+
+/* modos y perfiles */
+.modos{background:linear-gradient(180deg,var(--noche),#170f22)}
+.dos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.modo{position:relative;overflow:hidden;border-radius:var(--r3);padding:36px 34px;border:1px solid var(--linea);display:flex;flex-direction:column;gap:14px}
+.modo.pro{background:linear-gradient(150deg,#4a2a63 0%,#2a1b3d 70%)}
+.modo.lite{background:linear-gradient(150deg,#2b2a3e 0%,#1c1628 70%)}
+.modo .nom{display:flex;align-items:center;gap:14px}
+.modo .nom span{font-family:Silkscreen,Outfit,sans-serif;font-weight:700;font-size:clamp(26px,3vw,34px);letter-spacing:.01em}
+.modo .tag{padding:4px 12px;border-radius:999px;font-size:13px;font-weight:600}
+.pro .tag{background:var(--luna);color:var(--tinta)}
+.lite .tag{background:rgba(255,255,255,.1);color:var(--tiza)}
+.modo p{color:rgba(244,240,248,.84);font-size:17px;max-width:32em}
+.modo ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:10px}
+.modo li{display:flex;gap:12px;align-items:flex-start;font-size:16px}
+.modo li svg{color:var(--luna);margin-top:3px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chips span{font-size:13px;padding:4px 10px;border-radius:8px;background:rgba(0,0,0,.25);border:1px solid var(--linea);color:var(--gris)}
+.nota{margin-top:20px;color:var(--gris);font-size:15px}
+.perfiles{margin-top:72px}
+.perfiles h3{font-size:clamp(24px,2.6vw,30px);font-weight:800;letter-spacing:-.02em}
+.perfiles>p{color:var(--gris);margin-top:10px;max-width:40em}
+.escala{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:32px;position:relative}
+.escala::before{content:"";position:absolute;left:8%;right:8%;top:23px;height:2px;background:linear-gradient(90deg,#6c5a86,var(--luna));opacity:.55}
+.perfil{position:relative;padding:58px 22px 24px;border-radius:var(--r2);background:var(--ciruela);border:1px solid var(--linea)}
+.perfil::before{content:"";position:absolute;top:14px;left:22px;width:20px;height:20px;border-radius:50%;background:var(--noche);border:3px solid var(--c,#8b7aa6)}
+.perfil.rec{border-color:rgba(245,237,148,.5);background:linear-gradient(180deg,#2a2036,var(--ciruela))}
+.perfil b{display:block;font-size:20px;font-weight:700}
+.perfil i{display:block;font-style:normal;color:var(--luna);font-size:14px;font-weight:500;margin-top:2px}
+.perfil p{color:var(--gris);font-size:15px;margin-top:12px}
+.perfil .rect{position:absolute;top:12px;right:14px;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--luna);color:var(--tinta)}
+.extra{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:14px}
+.extra .perfil{padding:20px 22px;display:flex;gap:18px;align-items:flex-start}
+.extra .perfil::before{display:none}
+.extra .perfil .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--noche);color:var(--magenta);flex:none}
+.extra .perfil p{margin-top:4px}
+.extra kbd{font:600 13px Outfit,sans-serif;padding:2px 8px;border-radius:6px;background:var(--noche);border:1px solid var(--linea2);color:var(--tiza)}
+@media(max-width:960px){.dos,.extra{grid-template-columns:minmax(0,1fr)}.escala{grid-template-columns:repeat(2,minmax(0,1fr))}.escala::before{display:none}.modo{padding:30px 24px}}
+@media(max-width:480px){.escala{grid-template-columns:minmax(0,1fr)}}
+
+/* requisitos */
+.reqs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.tabla{border-radius:var(--r3);border:1px solid var(--linea);background:var(--ciruela);overflow:hidden}
+.tabla header{padding:24px 28px;border-bottom:1px solid var(--linea);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.tabla header span{font-size:14px;color:var(--gris)}
+.tabla.rec{border-color:rgba(245,237,148,.45)}
+.tabla.rec header{background:rgba(245,237,148,.06)}
+.tabla dl{margin:0;padding:8px 28px 18px}
+.tabla dl div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--linea)}
+.tabla dl div:last-child{border-bottom:0}
+.tabla dt{color:var(--gris2);font-size:15px}
+.tabla dd{margin:0;font-size:16px}
+.incl{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px 28px;color:var(--gris);font-size:15px}
+.incl span{display:inline-flex;gap:10px;align-items:center}
+.incl svg{color:var(--luna)}
+@media(max-width:860px){.reqs{grid-template-columns:minmax(0,1fr)}.tabla dl div{grid-template-columns:7.5em minmax(0,1fr)}.tabla header,.tabla dl{padding-left:20px;padding-right:20px}}
 
 /* instalar */
 .inst{background:linear-gradient(180deg,#160f20,var(--noche))}
@@ -218,6 +275,8 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;color:var(--gris);f
   <a class="marca" href="#inicio"><img src="assets/logo-sm.png" alt="" width="46" height="38"><span class="marca-txt">ASCENDERSMC</span></a>
   <nav aria-label="Principal">
    <a href="#descargar">Descargar</a>
+   <a href="#modos">Modos</a>
+   <a href="#requisitos">Requisitos</a>
    <a href="#instalar">Instalar</a>
    <a href="#preguntas">Preguntas</a>
    <a href="https://discord.gg/cdat4EDM44">Discord</a>
@@ -279,6 +338,82 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;color:var(--gris);f
  </div>
 </section>
 
+
+<section class="modos" id="modos" aria-labelledby="tModos">
+ <div class="wrap">
+  <div class="cab"><div><h2 id="tModos">Dos modos, un mismo servidor</h2><p>Elige el modo en el launcher antes de jugar. Puedes cambiarlo cuando quieras sin descargar otro modpack.</p></div></div>
+  <div class="dos">
+   <article class="modo pro">
+    <div class="nom"><span>Pro Mode</span><em class="tag">Experiencia completa</em></div>
+    <p>CobbleWorld completo, con todos los mods activos.</p>
+    <ul>
+     <li><svg class="i"><use href="#i-check"/></svg>Animaciones, sonidos ambientales y efectos visuales</li>
+     <li><svg class="i"><use href="#i-check"/></svg>Soporte de shaders con Iris</li>
+     <li><svg class="i"><use href="#i-check"/></svg>Pensado para equipos con gráficos dedicados</li>
+    </ul>
+   </article>
+   <article class="modo lite">
+    <div class="nom"><span>Lite Mode</span><em class="tag">Menos carga</em></div>
+    <p>Desactiva los mods puramente visuales y mantiene todo el contenido esencial del servidor.</p>
+    <ul>
+     <li><svg class="i"><use href="#i-check"/></svg>Mismo servidor, mismos Pokémon, mismo progreso</li>
+     <li><svg class="i"><use href="#i-check"/></svg>Ideal para gráficos integrados y portátiles</li>
+     <li><svg class="i"><use href="#i-check"/></svg>Con «Personalizar Lite» conservas los mods opcionales que quieras</li>
+    </ul>
+    <div class="chips" aria-label="Algunos mods que Lite desactiva"><span>Iris</span><span>Ambient Sounds</span><span>Not Enough Animations</span><span>Presence Footsteps</span><span>Visuality</span><span>Legendary Tooltips</span><span>y 15 más</span></div>
+   </article>
+  </div>
+
+  <div class="perfiles">
+   <h3>Perfiles de rendimiento</h3>
+   <p>Ajustes de CobbleWorld que el launcher aplica al iniciar el juego. Empieza con Equilibrado y sube o baja según cómo vaya tu equipo.</p>
+   <div class="escala">
+    <div class="perfil" style="--c:#8b7aa6"><b>Lite</b><i>Mínima carga</i><p>Para gráficos integrados o caídas fuertes en el spawn. Los Pokémon lejanos aparecen más tarde.</p></div>
+    <div class="perfil rec" style="--c:#c56cc1"><span class="rect">Recomendado</span><b>Equilibrado</b><i>Uso diario</i><p>El mejor punto de partida para jugar en el servidor. Conserva la luz suave y reduce efectos en zonas concurridas.</p></div>
+    <div class="perfil" style="--c:#e3b8d8"><b>Pro</b><i>Exploración</i><p>Más alcance de vista si Equilibrado ya va fluido. Conserva el clima ligero y reduce partículas.</p></div>
+    <div class="perfil" style="--c:#f5ed94"><b>Fabuloso</b><i>Más detalle</i><p>Para equipos con margen de GPU. Prioriza la imagen y puede bajar los FPS en bosques o con muchos efectos.</p></div>
+   </div>
+   <div class="extra">
+    <div class="perfil"><span class="ic"><svg class="i"><use href="#i-cubo"/></svg></span><div><b>Manual</b><i>Tus ajustes</i><p>Recupera tus ajustes guardados. El launcher deja de aplicar perfiles al iniciar.</p></div></div>
+    <div class="perfil"><span class="ic"><svg class="i"><use href="#i-rayo"/></svg></span><div><b>Mídelo en tu equipo</b><i>Comparar perfiles</i><p>En el juego pulsa <kbd>F3</kbd> + <kbd>L</kbd> y repite el mismo recorrido 10 segundos con cada perfil. Al cerrar Minecraft, el launcher te muestra el resultado.</p></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="requisitos" aria-labelledby="tReq" style="padding-top:40px">
+ <div class="wrap">
+  <div class="cab"><div><h2 id="tReq">Requisitos</h2><p>Con lo mínimo juegas en Lite Mode con el perfil Lite. Con lo recomendado, Pro Mode en Equilibrado o superior.</p></div></div>
+  <div class="reqs">
+   <div class="tabla">
+    <header><h3>Mínimo</h3><span>Lite Mode</span></header>
+    <dl>
+     <div><dt>Sistema</dt><dd>Windows 10 de 64 bits o macOS 11</dd></div>
+     <div><dt>Procesador</dt><dd>4 hilos</dd></div>
+     <div><dt>Memoria</dt><dd>8 GB de RAM (4 GB para Minecraft)</dd></div>
+     <div><dt>Gráficos</dt><dd>Integrados compatibles con OpenGL 4.4</dd></div>
+     <div><dt>Espacio</dt><dd>6 GB libres</dd></div>
+    </dl>
+   </div>
+   <div class="tabla rec">
+    <header><h3>Recomendado</h3><span>Pro Mode</span></header>
+    <dl>
+     <div><dt>Sistema</dt><dd>Windows 11 de 64 bits o macOS reciente</dd></div>
+     <div><dt>Procesador</dt><dd>6 a 8 hilos</dd></div>
+     <div><dt>Memoria</dt><dd>16 GB de RAM (6 a 8 GB para Minecraft)</dd></div>
+     <div><dt>Gráficos</dt><dd>Tarjeta dedicada o Mac con chip M</dd></div>
+     <div><dt>Espacio</dt><dd>10 GB libres, mejor en SSD</dd></div>
+    </dl>
+   </div>
+  </div>
+  <div class="incl">
+   <span><svg class="i"><use href="#i-check"/></svg>Java 21 incluido: no tienes que instalarlo</span>
+   <span><svg class="i"><use href="#i-check"/></svg>Memoria para Minecraft ajustable de 2 a 16 GB (4 GB por defecto)</span>
+   <span><svg class="i"><use href="#i-check"/></svg>Premium y no premium</span>
+  </div>
+ </div>
+</section>
+
 <section class="inst" id="instalar" aria-labelledby="tInst">
  <div class="wrap">
   <div class="cab"><div><h2 id="tInst">Instalar en cuatro pasos</h2><p>Lo haces una sola vez. Después abres el launcher y pulsas Jugar.</p></div></div>
@@ -306,8 +441,9 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;color:var(--gris);f
      <h3>Antes de empezar</h3>
      <ul class="req">
       <li><svg class="i"><use href="#i-check"/></svg><span>Minecraft premium o no premium, los dos funcionan</span></li>
-      <li><svg class="i"><use href="#i-check"/></svg><span>Windows 10 u 11 de 64 bits, o macOS</span></li>
+      <li><svg class="i"><use href="#i-check"/></svg><span>Windows 10 u 11 de 64 bits, o macOS (ver <a href="#requisitos">requisitos</a>)</span></li>
       <li><svg class="i"><use href="#i-check"/></svg><span>Conexión a internet para la primera descarga</span></li>
+      <li><svg class="i"><use href="#i-check"/></svg><span>Java no hace falta: el launcher trae Java 21</span></li>
      </ul>
     </div>
     <div class="panel">
@@ -333,6 +469,8 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;color:var(--gris);f
   <div>
    <details><summary>¿Necesito tener Minecraft comprado?<span class="mas"><svg class="i" style="width:16px;height:16px"><use href="#i-mas"/></svg></span></summary><div class="resp"><p>No. El launcher funciona con cuentas premium y no premium. Si compraste Minecraft, entra con tu cuenta de Microsoft. Si no, usa el modo no premium.</p></div></details>
    <details><summary>¿Qué modpack y versión usa el servidor?<span class="mas"><svg class="i" style="width:16px;height:16px"><use href="#i-mas"/></svg></span></summary><div class="resp"><p>CobbleWorld sobre Minecraft 1.21.1. El launcher lo descarga e instala por ti, así que no tienes que buscar mods por tu cuenta.</p></div></details>
+   <details><summary>¿Qué modo elijo, Pro o Lite?<span class="mas"><svg class="i" style="width:16px;height:16px"><use href="#i-mas"/></svg></span></summary><div class="resp"><p>Si tu equipo tiene tarjeta gráfica dedicada, empieza en Pro Mode con el perfil Equilibrado. Si usas gráficos integrados o un portátil, usa Lite Mode. Juegas en el mismo servidor con cualquiera de los dos y puedes cambiar cuando quieras.</p></div></details>
+   <details><summary>¿Tengo que instalar Java?<span class="mas"><svg class="i" style="width:16px;height:16px"><use href="#i-mas"/></svg></span></summary><div class="resp"><p>No. El launcher descarga y verifica su propio Java 21 la primera vez que lo abres.</p></div></details>
    <details><summary>Windows dice que el archivo puede ser peligroso<span class="mas"><svg class="i" style="width:16px;height:16px"><use href="#i-mas"/></svg></span></summary><div class="resp"><p>Es el aviso de SmartScreen que sale con programas nuevos. Pulsa «Más información» y luego «Ejecutar de todas formas».</p><p>Descarga el launcher solo desde esta página o desde el GitHub oficial.</p></div></details>
    <details><summary>macOS no me deja abrir la app<span class="mas"><svg class="i" style="width:16px;height:16px"><use href="#i-mas"/></svg></span></summary><div class="resp"><p>Haz clic derecho sobre la app y elige «Abrir». Si sigue bloqueada, ve a Ajustes del Sistema, «Privacidad y seguridad», y pulsa «Abrir igualmente».</p></div></details>
    <details><summary>¿Qué Mac tengo, Apple Silicon o Intel?<span class="mas"><svg class="i" style="width:16px;height:16px"><use href="#i-mas"/></svg></span></summary><div class="resp"><p>Abre el menú Apple y elige «Acerca de este Mac». Si dice «Chip Apple M1» o superior, es Apple Silicon. Si dice «Procesador Intel», descarga la versión Intel.</p></div></details>
@@ -387,6 +525,8 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;color:var(--gris);f
    <div><h4>Servidor</h4><ul>
     <li>ascendersmc.online</li>
     <li><button type="button" data-copiar>Copiar IP</button></li>
+    <li><a href="#modos">Modos y perfiles</a></li>
+    <li><a href="#requisitos">Requisitos</a></li>
     <li><a href="#instalar">Cómo instalar</a></li>
    </ul></div>
   </div>
